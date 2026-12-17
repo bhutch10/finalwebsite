@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High Country Trout | Fishing Utah's Mountain Lakes</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+
+    <!-- Top navigation bar -->
+    <div class="site-nav">
+        <a class="nav-home" href="index.html">&larr; Back to Main Site</a>
+        <div class="nav-links">
+            <a href="#spots">Spots</a>
+            <a href="#lures">Lures</a>
+            <a href="#photos">Photos</a>
+            <a href="#video">Video</a>
+            <a href="#data">Data</a>
+            <a href="webapp.html">Web App</a>
+        </div>
+    </div>
+
+    <!-- Hero banner -->
+    <div class="hero" id="top">
+        <div class="hero-text">
+            <h1>High Country Trout</h1>
+            <p>Chasing rainbows and cutthroat in Utah's mountain lakes</p>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- Intro -->
+        <div class="card intro">
+            <h2>Why I Fish</h2>
+            <p>
+                There's nothing like standing on a rocky shoreline at a high-mountain reservoir,
+                casting a spoon as far as it will go and feeling a trout hit on the retrieve.
+                My favorite way to fish is from shore with spinning gear and metal lures,
+                and my home waters are the mountain lakes of central Utah.
+            </p>
+            <p>Jump to: <a href="#spots">my favorite spots</a> &middot; <a href="#lures">my go-to lures</a> &middot; <a href="#video">video</a></p>
+        </div>
+
+        <!-- Spots: ordered list with nested unordered lists -->
+        <div class="card" id="spots">
+            <h2>My Favorite Spots</h2>
+            <ol class="spot-list">
+                <li>
+                    <span class="item-title">Scofield Reservoir</span>
+                    <ul>
+                        <li>Location: Scofield State Park, Carbon County, Utah</li>
+                        <li>Fish: rainbow, cutthroat, and tiger trout</li>
+                        <li>Best time: right after ice-off in spring, and again in the fall</li>
+                        <li>Why I love it: big open water, rocky points, and fish that hit hard</li>
+                    </ul>
+                </li>
+                <li>
+                    <span class="item-title">Tibble Fork Reservoir</span>
+                    <ul>
+                        <li>Location: American Fork Canyon, Utah County</li>
+                        <li>Fish: stocked rainbow trout</li>
+                        <li>Best time: late spring through early summer</li>
+                        <li>Why I love it: a quick drive up the canyon with great mountain views</li>
+                    </ul>
+                </li>
+            </ol>
+            <p class="note">Always check the current Utah DWR fishing guidebook for limits and regulations before you go.</p>
+        </div>
+
+        <!-- Lures: ordered list with nested unordered lists -->
+        <div class="card" id="lures">
+            <h2>My Go-To Lures</h2>
+            <ol class="lure-list">
+                <li>
+                    <span class="item-title">Kastmaster</span>
+                    <ul>
+                        <li>Casts a mile, which is perfect for reaching fish from shore on big water</li>
+                        <li>Works at any speed: flutter it slow or burn it fast</li>
+                        <li>Gold and silver are classic trout colors</li>
+                    </ul>
+                </li>
+                <li>
+                    <span class="item-title">Jake's Spin-a-Lure</span>
+                    <ul>
+                        <li>Wobbles and flashes like a wounded baitfish</li>
+                        <li>Great for covering water when the fish are spread out</li>
+                        <li>A favorite on Utah reservoirs for decades</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <!-- Photos -->
+        <div class="card" id="photos">
+            <h2>From the Shoreline at Scofield</h2>
+            <div class="photo-grid">
+                <div class="photo">
+                    <img src="assets/img/fish-1.jpg" alt="Holding a rainbow trout on the rocky shore of Scofield Reservoir">
+                    <p class="caption">A rainbow trout on a sunny spring day</p>
+                </div>
+                <div class="photo">
+                    <img src="assets/img/fish-4.jpg" alt="Holding a cutthroat trout at Scofield Reservoir at dusk">
+                    <p class="caption">A cutthroat caught at dusk</p>
+                </div>
+                <div class="photo">
+                    <img src="assets/img/fish-3.jpg" alt="Casting from the rocks at Scofield Reservoir under a clear blue sky">
+                    <p class="caption">Casting from the rocks</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- YouTube video -->
+        <div class="card" id="video">
+            <h2>Watch: Fall Fishing at Scofield</h2>
+            <div class="video-wrap">
+                <iframe
+                    src="https://www.youtube.com/embed/vxCYlLPjNzQ"
+                    title="HOT Fall Fishing at Scofield Reservoir: Report + Tips!"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Tableau -->
+        <div class="card" id="data">
+            <h2>Fishing by the Numbers</h2>
+            <p>Where and how many fish Utah stocks each year. Hover, click, and filter to explore.</p>
+            <div class="tableau-wrap">
+                <tableau-viz
+                    src="https://public.tableau.com/views/UtahFishStockingReport/RainbowDash"
+                    toolbar="bottom">
+                </tableau-viz>
+            </div>
+            <p class="note">
+                Visualization: <a href="https://public.tableau.com/app/profile/kyle.sheffield/viz/UtahFishStockingReport/RainbowDash">Utah Fish Stocking Report</a>
+                by Kyle Sheffield on Tableau Public.
+            </p>
+        </div>
+
+        <!-- Bottom links -->
+        <div class="card links">
+            <h2>Explore More</h2>
+            <p>
+                <a class="button" href="webapp.html">Try My Web App</a>
+                <a class="button secondary" href="index.html">Back to Main Site</a>
+            </p>
+            <p><a href="#top">Back to top &uarr;</a></p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>Tight lines from the Utah high country.</p>
+    </div>
+
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</body>
+</html>
